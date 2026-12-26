@@ -60,4 +60,4 @@ flowchart LR
 Next.js 16 and TypeScript on Vercel, Supabase (Postgres, Auth, row-level security), the Claude API with tool use and web search, a hand-built Model Context Protocol server, GitHub Actions for scheduled work.
 
 ## About
-I'm a technical architect working on AI-enabled systems. This is a hobby project, built with Claude as a pairing partner. It is not investment advice, and the application code is private.
+I'm a technical architect. This is a hobby project, built with Claude as a pairing partner. It is not investment advice, and the application code is private.
